@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "localnetworks",
+  "version": "${version}",
+  "name": "LocalNetworks",
+  "description": "Door baithe dosto ke saath khelo",
+  "environment": "client",
+  "entrypoints": { "client": ["ln.LocalNetworks"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
